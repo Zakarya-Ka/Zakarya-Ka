@@ -2,7 +2,7 @@
 I work with Python and NLP, with a focus on corpus linguistics and named entity recognition.
 
 ## Projects
-(coming soon)
+- **[NER Analysis with spaCy & Stanza](https://github.com/Zakarya-Ka/ner-spacy-stanza)**: compare NER libraries on your own text files. [Live demo](https://huggingface.co/spaces/Zakarya-Ka/NER-analysis-based-on-spaCy_Stanza)
 
 <!--
 **Zakarya-Ka/Zakarya-Ka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
